@@ -1,0 +1,6 @@
+{
+  "name": "MultiMedia.app",
+  "description": "MultiMedia.app provides an all-in-one suite of media tools, perfectly responsive on iOS and Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
